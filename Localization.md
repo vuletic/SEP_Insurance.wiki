@@ -1,0 +1,2 @@
+This application gives customers the ability to easily change language. Just by clicking desired language icon customer can choose between English and Serbian language. Icon is located on top right corner of a page, inside header. When button is clicked all of the text has changed to choosen language.
+![Localization](https://github.com/vuletic/SEP_Insurance/blob/br/Git_images/header.png)
